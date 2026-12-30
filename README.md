@@ -15,6 +15,9 @@ Until then, run the following command to install all the necessary dependencies
 sudo pacman -S ghostty hyprland hyprpaper hyprshot waypaper waybar
 ``` 
 
+### TO DO
+I already have a simple install.sh file, waypaper is not included since it's an AUR package, gotta update the script to be able to parse pacman and AUR packages while accounting for comments and failcases...
+
 ## Installation
 Clone this repository into your home folder
 ```bash
