@@ -1,5 +1,6 @@
 # cl0seted's dotfiles
-This is my configuration for my Hyprland on Arch Linux. 
+This is my configuration for my system, running Hyprland on Arch Linux. 
+This has diverging configurations for both my PC and laptop.
 
 ## Requirements
 Make sure that you have git and stow on your system
@@ -20,7 +21,9 @@ Clone this repository into your home folder
 $ git clone https://github.com/cl0seted/dotfiles
 $ cd dotfiles
 ```
-Use GNU Stow to automatically generate symlinks
+Use GNU Stow in the dotfiles/ directory to automatically generate symlinks. 
+Change pc to laptop and vice versa as according to system
 ```bash
-$ stow .
+$ stow common
+$ stow pc
 ```
