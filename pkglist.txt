@@ -1,0 +1,6 @@
+ghostty
+hyprland
+hyprpaper
+hyprshot
+waypaper
+waybar
